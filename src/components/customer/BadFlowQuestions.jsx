@@ -93,7 +93,7 @@ export const BadFlowQuestions = () => {
             We're sorry for the issue
           </h2>
           <p className="text-[11px] text-slate-500 font-medium">
-            Help Barani Cars understand what went wrong
+            Help Barani car Accessories understand what went wrong
           </p>
         </div>
       </div>
@@ -170,7 +170,7 @@ export const BadFlowQuestions = () => {
               onChange={(e) => setWantsCallback(e.target.checked)}
               className="rounded text-purple-600 focus:ring-purple-500"
             />
-            <span>Yes, please have a Barani Cars manager call/message me</span>
+            <span>Yes, please have a Barani car Accessories manager call/message me</span>
           </label>
         </div>
 

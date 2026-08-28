@@ -1,37 +1,37 @@
 /**
  * Deep Multi-Sentence Combinatorial Review Permutation Engine
  * Generates 1,000,000+ unique, non-repeating, high-converting Google 5-Star & 4-Star SEO reviews.
- * Custom built for Barani Cars (Cumbum, Theni District).
+ * Custom built for Barani car Accessories (Cumbum, Theni District).
  */
 
 const SEED_OPENERS_5_STAR = [
   "Hands down the best car modification and accessories shop in Cumbum!",
-  "Had an extraordinary car upgrade experience at Barani Cars today!",
-  "If you want genuine car accessories and flawless modification in Theni district, Barani Cars is the top choice!",
-  "Recently took my vehicle to Barani Cars Cumbum and the transformation is unbelievable!",
-  "Blown away by the exceptional standard of work delivered at Barani Cars!",
+  "Had an extraordinary car upgrade experience at Barani car Accessories today!",
+  "If you want genuine car accessories and flawless modification in Theni district, Barani car Accessories is the top choice!",
+  "Recently took my vehicle to Barani car Accessories Cumbum and the transformation is unbelievable!",
+  "Blown away by the exceptional standard of work delivered at Barani car Accessories!",
   "One of the most professional and trustworthy car customisation centres in the entire Theni region.",
-  "10/10 recommendation for Barani Cars! Super satisfied with their service and workmanship.",
+  "10/10 recommendation for Barani car Accessories! Super satisfied with their service and workmanship.",
   "Got my car customized here and the craftsmanship is completely next level!",
   "Top-tier automotive accessories and modification destination in Cumbum.",
-  "Outstanding customer service and genuine car styling products at Barani Cars.",
-  "Truly impressed by the technical expertise and neat execution by the team at Barani Cars!",
-  "Barani Cars in Cumbum has set a new benchmark for car accessories and detailing!",
+  "Outstanding customer service and genuine car styling products at Barani car Accessories.",
+  "Truly impressed by the technical expertise and neat execution by the team at Barani car Accessories!",
+  "Barani car Accessories in Cumbum has set a new benchmark for car accessories and detailing!",
   "Genuinely thrilled with the upgrade work done on my car today!",
   "Best place in Cumbum for car enthusiasts who want high-end styling and perfection.",
-  "Visited Barani Cars after hearing so many positive recommendations, and they lived up to every bit of hype!",
-  "A truly 5-star experience from start to finish at Barani Cars Cumbum!"
+  "Visited Barani car Accessories after hearing so many positive recommendations, and they lived up to every bit of hype!",
+  "A truly 5-star experience from start to finish at Barani car Accessories Cumbum!"
 ];
 
 const SEED_OPENERS_4_STAR = [
   "Really good car accessories and modification shop in Cumbum.",
-  "Had a very pleasant and satisfactory car styling experience at Barani Cars.",
+  "Had a very pleasant and satisfactory car styling experience at Barani car Accessories.",
   "Great place in Theni district to get your car fitted with quality accessories.",
-  "Solid 4-star workmanship on my vehicle at Barani Cars Cumbum.",
+  "Solid 4-star workmanship on my vehicle at Barani car Accessories Cumbum.",
   "Prompt service and good quality automotive fittings at fair prices.",
   "Happy with the accessory installation and overall care taken by the team.",
   "Reliable and skilled car modification workshop in Cumbum town.",
-  "Good experience getting my car accessories upgraded at Barani Cars."
+  "Good experience getting my car accessories upgraded at Barani car Accessories."
 ];
 
 const SERVICE_TEMPLATES = {
@@ -109,7 +109,7 @@ const VALUE_AND_TIMELINE_SENTENCES_4_STAR = [
 ];
 
 const LOCAL_SEO_KEYWORDS = [
-  "Barani Cars Cumbum",
+  "Barani car Accessories Cumbum",
   "car accessories Cumbum",
   "car modification Theni",
   "best car audio setup",
@@ -121,10 +121,10 @@ const LOCAL_SEO_KEYWORDS = [
 ];
 
 const OUTRO_RECOMMENDATIONS_5_STAR = [
-  "Kudos to the entire Barani Cars crew! Will definitely come back for all my future automotive upgrades.",
-  "If you love your car, Barani Cars Cumbum is the ultimate destination you can blindly trust!",
-  "A big thumbs up to the team! Highly recommending Barani Cars to all car owners in Cumbum and Theni district.",
-  "100% satisfied customer here! Thank you Barani Cars for making my car look and feel brand new.",
+  "Kudos to the entire Barani car Accessories crew! Will definitely come back for all my future automotive upgrades.",
+  "If you love your car, Barani car Accessories Cumbum is the ultimate destination you can blindly trust!",
+  "A big thumbs up to the team! Highly recommending Barani car Accessories to all car owners in Cumbum and Theni district.",
+  "100% satisfied customer here! Thank you Barani car Accessories for making my car look and feel brand new.",
   "Will definitely recommend them to all my friends and family looking for top-notch car customizations.",
   "Easily the #1 car accessories shop in the region. Keep up the phenomenal work!",
   "Extremely happy with the overall outcome and will be returning soon for my next mod project.",
@@ -133,8 +133,8 @@ const OUTRO_RECOMMENDATIONS_5_STAR = [
 
 const OUTRO_RECOMMENDATIONS_4_STAR = [
   "Good job by the team. Keep up the good work!",
-  "Happy with the service and would recommend Barani Cars to nearby vehicle owners.",
-  "Thank you Barani Cars for the neat service.",
+  "Happy with the service and would recommend Barani car Accessories to nearby vehicle owners.",
+  "Thank you Barani car Accessories for the neat service.",
   "A reliable shop in Cumbum for your routine car accessory requirements."
 ];
 
@@ -155,7 +155,7 @@ function getRandomSample(array, count = 2, seedOffset = 0) {
  * Generate 500+ Combinations of Natural, Diverse, SEO-Boosted Reviews
  */
 export function generateSmartReviewSuite({
-  businessName = "Barani Cars",
+  businessName = "Barani car Accessories",
   selectedServices = [],
   tags = [],
   customerComment = "",

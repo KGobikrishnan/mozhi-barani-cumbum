@@ -106,12 +106,12 @@ export const Services = () => {
     <div className="min-h-screen bg-[#0a0a0a] text-gray-100 font-['Plus_Jakarta_Sans',sans-serif] selection:bg-[#ff4d00] selection:text-white pb-20">
       {/* SEO Meta Tags */}
       <Helmet>
-        <title>Our Services | Barani Cars Cumbum - Premium Car Modification Studio</title>
+        <title>Our Services | Barani car Accessories Cumbum - Premium Car Modification Studio</title>
         <meta 
           name="description" 
-          content="Explore Barani Cars' premium car modification services in Cumbum: Alloy wheels, ceramic coating, custom seat covers, Android audio systems, car wrapping & performance upgrades." 
+          content="Explore Barani car Accessories' premium car modification services in Cumbum: Alloy wheels, ceramic coating, custom seat covers, Android audio systems, car wrapping & performance upgrades." 
         />
-        <meta name="keywords" content="Car modifications Cumbum, Alloy wheels Theni, Car polishing Cumbum, Seat covers Theni, Android car screen, Barani Cars services" />
+        <meta name="keywords" content="Car modifications Cumbum, Alloy wheels Theni, Car polishing Cumbum, Seat covers Theni, Android car screen, Barani car Accessories services" />
       </Helmet>
 
       {/* Navigation Header Bar */}
@@ -235,7 +235,7 @@ export const Services = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
             <div>
               <span className="text-[#ff6b00] text-xs font-bold tracking-widest uppercase mb-2 block">
-                Why Drivers Choose Barani Cars
+                Why Drivers Choose Barani car Accessories
               </span>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-white font-['Outfit'] mb-4">
                 State-of-the-Art Fitting Bay in Cumbum
@@ -307,7 +307,7 @@ export const Services = () => {
 
       {/* Footer */}
       <footer className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 pt-8 border-t border-[#1c1c1c] text-center text-xs text-gray-500">
-        <p>© {new Date().getFullYear()} Barani Cars. Transform your ride in Cumbum, Theni District, Tamil Nadu.</p>
+        <p>© {new Date().getFullYear()} Barani car Accessories. Transform your ride in Cumbum, Theni District, Tamil Nadu.</p>
       </footer>
     </div>
   );

@@ -147,15 +147,10 @@ export const FeatureSelectionScreen = () => {
           </div>
         </div>
 
-        {/* Store Name with Verified Icon */}
-        <div className="flex items-center justify-center gap-1.5">
-          <h1 className="text-lg sm:text-xl font-black text-slate-900 tracking-tight font-heading">
-            {business.name}
-          </h1>
-          <div className="w-4 h-4 rounded-full bg-purple-600 text-white flex items-center justify-center">
-            <CheckCircle2 className="w-3 h-3 stroke-[3]" />
-          </div>
-        </div>
+        {/* Store Name */}
+        <h1 className="text-lg sm:text-xl font-black text-slate-900 tracking-tight font-heading">
+          {business.name}
+        </h1>
 
         {/* Selected Services Pill Preview */}
         {selectedServices && selectedServices.length > 0 && (

@@ -19,7 +19,7 @@ import {
 } from 'lucide-react';
 import { ReviewCard } from '../components/ReviewCard';
 
-// 8+ Realistic Tamil Nadu Customer Reviews for Barani Cars
+// 8+ Realistic Tamil Nadu Customer Reviews for Barani car Accessories
 const REVIEWS_DATA = [
   {
     id: 1,
@@ -52,7 +52,7 @@ const REVIEWS_DATA = [
     service: 'Accessories',
     carModel: 'Mahindra Thar 4x4',
     verified: true,
-    comment: 'Installed 9-inch Android screen with DSP amplifier, Matrix LED headlights, and 7D floor mats. Coupler-to-coupler wiring with zero wire cuts, keeping my vehicle warranty safe. Barani Cars team is top tier.'
+    comment: 'Installed 9-inch Android screen with DSP amplifier, Matrix LED headlights, and 7D floor mats. Coupler-to-coupler wiring with zero wire cuts, keeping my vehicle warranty safe. Barani car Accessories team is top tier.'
   },
   {
     id: 4,
@@ -74,7 +74,7 @@ const REVIEWS_DATA = [
     service: 'Accessories',
     carModel: 'Tata Nexon EV',
     verified: true,
-    comment: 'Upgraded to bi-LED projector fog lamps and ambient cabin lighting. Night driving on the ghat road to Kumily feels completely safe now with wide beam spread. Great hospitality from the Barani Cars staff.'
+    comment: 'Upgraded to bi-LED projector fog lamps and ambient cabin lighting. Night driving on the ghat road to Kumily feels completely safe now with wide beam spread. Great hospitality from the Barani car Accessories staff.'
   },
   {
     id: 6,
@@ -130,7 +130,7 @@ export const Reviews = () => {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "AutoRepair",
-    "name": "Barani Cars",
+    "name": "Barani car Accessories",
     "image": "/logo.png",
     "@id": "https://baranicaraccessories.com",
     "url": "https://baranicaraccessories.com",
@@ -228,12 +228,12 @@ export const Reviews = () => {
     <div className="min-h-screen bg-[#0a0a0a] text-gray-100 font-['Plus_Jakarta_Sans',sans-serif] selection:bg-[#ff4d00] selection:text-white pb-20">
       {/* SEO Helmet Tags + Schema */}
       <Helmet>
-        <title>Barani Cars Reviews | Best Car Modification in Cumbum</title>
+        <title>Barani car Accessories Reviews | Best Car Modification in Cumbum</title>
         <meta 
           name="description" 
-          content="Read real customer reviews of Barani Cars, Cumbum's top car modification studio. 25000+ happy customers trust Barani Cars for alloy wheels, car polish, and accessories." 
+          content="Read real customer reviews of Barani car Accessories, Cumbum's top car modification studio. 25000+ happy customers trust Barani car Accessories for alloy wheels, car polish, and accessories." 
         />
-        <meta name="keywords" content="Barani Cars reviews, Car modification Cumbum reviews, Alloy wheels Theni reviews, Car accessories customer testimonials Cumbum" />
+        <meta name="keywords" content="Barani car Accessories reviews, Car modification Cumbum reviews, Alloy wheels Theni reviews, Car accessories customer testimonials Cumbum" />
         
         {/* JSON-LD Schema for LocalBusiness + AggregateRating */}
         <script type="application/ld+json">
@@ -423,7 +423,7 @@ export const Reviews = () => {
             </div>
 
             <h3 className="text-2xl sm:text-4xl font-extrabold text-white font-['Outfit'] tracking-tight mb-3">
-              Did you recently visit Barani Cars?
+              Did you recently visit Barani car Accessories?
             </h3>
             <p className="text-gray-300 text-sm sm:text-base mb-8 leading-relaxed">
               Your feedback fuels our passion for craftsmanship. Share your review on Google or help fellow car enthusiasts in Cumbum build their dream ride!
@@ -454,7 +454,7 @@ export const Reviews = () => {
 
       {/* Footer */}
       <footer className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-20 pt-8 border-t border-[#1c1c1c] text-center text-xs text-gray-500">
-        <p>© {new Date().getFullYear()} Barani Cars. Cumbum, Theni District, Tamil Nadu. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} Barani car Accessories. Cumbum, Theni District, Tamil Nadu. All rights reserved.</p>
       </footer>
     </div>
   );

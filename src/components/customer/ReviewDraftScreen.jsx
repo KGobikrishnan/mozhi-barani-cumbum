@@ -145,15 +145,10 @@ export const ReviewDraftScreen = () => {
           </div>
         </div>
 
-        {/* Store Name with Verified Icon */}
-        <div className="flex items-center justify-center gap-1.5">
-          <h1 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight font-heading">
-            {business.name}
-          </h1>
-          <div className="w-4 h-4 rounded-full bg-purple-600 text-white flex items-center justify-center">
-            <CheckCircle2 className="w-3.5 h-3.5 stroke-[3]" />
-          </div>
-        </div>
+        {/* Store Name */}
+        <h1 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight font-heading">
+          {business.name}
+        </h1>
 
         <div className="flex items-center justify-center gap-2 text-[11px] font-semibold text-slate-500 mt-1 flex-wrap">
           <span className="flex items-center gap-1 text-purple-900 font-extrabold bg-gradient-to-r from-purple-50 via-pink-50 to-blue-50 border border-purple-200/80 px-2.5 py-0.5 rounded-full shadow-2xs">

@@ -26,7 +26,7 @@ const ICON_MAP = {
 
 export const ServiceCard = ({ service, onEnquire }) => {
   const IconComponent = ICON_MAP[service.iconKey] || Wrench;
-  const whatsappUrl = `https://wa.me/919999999999?text=${encodeURIComponent(`Hi Barani Cars, I would like to enquire about ${service.name} for my car.`)}`;
+  const whatsappUrl = `https://wa.me/919999999999?text=${encodeURIComponent(`Hi Barani car Accessories, I would like to enquire about ${service.name} for my car.`)}`;
 
   return (
     <div className="group relative bg-[#111111] rounded-2xl p-6 sm:p-7 border border-[#222222] hover:border-[#ff4d00]/60 transition-all duration-300 flex flex-col justify-between hover:-translate-y-1.5 hover:shadow-[0_12px_30px_rgba(255,77,0,0.15)]">

@@ -1,10 +1,10 @@
 export const INITIAL_BUSINESS = {
   id: "barani-cars",
   slug: "barani-cars",
-  name: "Barani Cars",
+  name: "Barani car Accessories",
   branch: "Cumbum Main Branch",
   category: "Car Modifications & Accessories",
-  ownerName: "Barani Cars",
+  ownerName: "Barani car Accessories",
   email: "contact@baranicaraccessories.com",
   phone: "+91 98421 23456",
   plan: "Pro Enterprise",
@@ -25,7 +25,7 @@ export const INITIAL_MERCHANTS_LIST = [
   INITIAL_BUSINESS
 ];
 
-// Product & Services Catalogue for Barani Cars
+// Product & Services Catalogue for Barani car Accessories
 export const BARANI_SERVICES = [
   {
     id: 'audio_systems',
@@ -125,7 +125,7 @@ export const INITIAL_FEEDBACK_ENTRIES = [
     touchpoint: "Fitting Bay (QR-01)",
     createdAt: "2026-08-20T11:30:00Z",
     notes: [
-      { id: "n1", author: "Barani Cars Manager", text: "Customer contacted and resolved.", timestamp: "2026-08-20T12:00:00Z" }
+      { id: "n1", author: "Barani car Accessories Manager", text: "Customer contacted and resolved.", timestamp: "2026-08-20T12:00:00Z" }
     ]
   }
 ];
@@ -134,7 +134,7 @@ export const INITIAL_QR_STANDS = [
   {
     id: "QR-01",
     merchantId: "barani-cars",
-    name: "Barani Cars Reception Counter",
+    name: "Barani car Accessories Reception Counter",
     location: "Main Fitting Lounge",
     scans: 1240,
     goodCount: 1180,
@@ -153,7 +153,7 @@ export const INITIAL_ANALYTICS_DATA = {
   conversionRate: 86.3
 };
 
-// Fallback dynamic generator so ANY slug returns Barani Cars or formatted store profile
+// Fallback dynamic generator so ANY slug returns Barani car Accessories or formatted store profile
 export const getMerchantBySlugOrFallback = (slug, existingList = INITIAL_MERCHANTS_LIST) => {
   if (!slug || slug === 'barani-cars' || slug === 'barani') return INITIAL_BUSINESS;
   
@@ -194,7 +194,7 @@ import { generateSmartReviewSuite } from './reviewGenerator';
 
 // Client-side AI Review Generator customized for Car Accessories & Modifications
 export const generateClientSideAiReview = ({
-  businessName = "Barani Cars",
+  businessName = "Barani car Accessories",
   businessCategory = "Car Modifications & Accessories",
   selectedServices = [],
   tags = [],

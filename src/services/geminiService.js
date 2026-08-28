@@ -8,7 +8,7 @@ import { generateSmartReviewSuite } from '../data/reviewGenerator';
 const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY || '';
 
 export const generateGeminiReview = async ({
-  businessName = "Barani Cars",
+  businessName = "Barani car Accessories",
   businessCategory = "Car Modifications & Accessories",
   selectedServices = [],
   tags = [],
@@ -42,7 +42,7 @@ Return ONLY a valid JSON object with the following structure and no markdown for
   "enthusiastic": "An excited, highly passionate review with emojis",
   "short": "A crisp, concise 2-sentence review",
   "detailed": "A comprehensive paragraph describing the work, time, and quality",
-  "keywords": ["5 local keyword phrases like 'Barani Cars Cumbum', 'alloy wheels Theni'"]
+  "keywords": ["5 local keyword phrases like 'Barani car Accessories Cumbum', 'alloy wheels Theni'"]
 }`;
 
   try {
@@ -84,7 +84,7 @@ Return ONLY a valid JSON object with the following structure and no markdown for
           short: parsed.short,
           detailed: parsed.detailed
         },
-        keywords: parsed.keywords || ['Barani Cars Cumbum', 'car accessories', 'alloy wheels']
+        keywords: parsed.keywords || ['Barani car Accessories Cumbum', 'car accessories', 'alloy wheels']
       };
     }
   } catch (err) {

@@ -191,7 +191,7 @@ export const CustomerWelcome = () => {
           <div className="flex-1 min-w-0">
             <div className="inline-flex items-center gap-1 px-2.5 py-0.5 bg-gradient-to-r from-blue-50 via-purple-50 to-pink-50 text-purple-900 border border-purple-200/80 rounded-full text-[8px] font-black uppercase tracking-wider mb-1 shadow-2xs">
               <Sparkles className="w-2.5 h-2.5 text-purple-600" />
-              <span>Barani Cars Cumbum</span>
+              <span>Barani car Accessories Cumbum</span>
             </div>
 
             <h3 className="text-sm sm:text-base font-black text-slate-900 leading-tight">
@@ -238,7 +238,7 @@ export const CustomerWelcome = () => {
         {/* Enterprise Security Pill Banner */}
         <div className="w-full py-1.5 mt-3.5 bg-gradient-to-r from-blue-50/90 via-purple-50/90 to-pink-50/90 rounded-2xl border border-purple-200/70 text-[9.5px] font-extrabold text-purple-950 flex items-center justify-center gap-1.5 shadow-2xs">
           <ShieldCheck className="w-3.5 h-3.5 text-purple-600 shrink-0" />
-          <span>Barani Cars Certified Review &amp; Quality Touchpoint</span>
+          <span>Barani car Accessories Certified Review &amp; Quality Touchpoint</span>
         </div>
       </div>
 

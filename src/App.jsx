@@ -14,10 +14,10 @@ function App() {
         {/* Dynamic Shop URL Review Flow: /r/:shopSlug */}
         <Route path="/r/:shopSlug" element={<CustomerGatewayLayout />} />
 
-        {/* Barani Cars Services Page */}
+        {/* Barani car Accessories Services Page */}
         <Route path="/services" element={<Services />} />
 
-        {/* Barani Cars Reviews & Testimonials Page */}
+        {/* Barani car Accessories Reviews & Testimonials Page */}
         <Route path="/reviews" element={<Reviews />} />
 
         {/* Catch-all redirect to user panel */}

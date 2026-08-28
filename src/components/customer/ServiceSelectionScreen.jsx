@@ -114,7 +114,7 @@ export const ServiceSelectionScreen = () => {
             Which service did you <span className="bg-gradient-to-r from-[#2563EB] via-[#9333EA] to-[#F43F5E] bg-clip-text text-transparent">get today?</span>
           </h2>
           <p className="text-[11px] text-slate-500 mt-0.5 font-medium">
-            Select the work done on your car at <strong className="text-purple-700 font-bold">Barani Cars 🚗</strong>
+            Select the work done on your car at <strong className="text-purple-700 font-bold">Barani car Accessories 🚗</strong>
           </p>
         </div>
       </div>
