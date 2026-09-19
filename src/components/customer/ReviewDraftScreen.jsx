@@ -112,7 +112,7 @@ export const ReviewDraftScreen = () => {
     }
 
     // 2. Open Google Review URL directly
-    const targetUrl = business.googlePlaceUrl || 'https://g.page/r/CYvzhQUHWixPEBM/review';
+    const targetUrl = business.googlePlaceUrl || 'https://g.page/r/Cb1zt1msXsX9EBM/review';
     window.open(targetUrl, '_blank', 'noopener,noreferrer');
 
     // 3. Trigger thank-you modal

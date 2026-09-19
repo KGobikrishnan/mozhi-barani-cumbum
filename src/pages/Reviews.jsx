@@ -222,7 +222,7 @@ export const Reviews = () => {
     { label: 'Accessories', value: 'Accessories' }
   ];
 
-  const googleReviewSubmissionUrl = "https://g.page/r/CYvzhQUHWixPEBM/review";
+  const googleReviewSubmissionUrl = "https://g.page/r/Cb1zt1msXsX9EBM/review";
 
   return (
     <div className="min-h-screen bg-[#0a0a0a] text-gray-100 font-['Plus_Jakarta_Sans',sans-serif] selection:bg-[#ff4d00] selection:text-white pb-20">

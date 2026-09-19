@@ -13,7 +13,7 @@ export const INITIAL_BUSINESS = {
   bannerUrl: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80",
   tagline: "Premium Car Modifications, Custom Audio & Accessories in Cumbum",
   address: "Theni Main Road, Cumbum, Theni District, Tamil Nadu",
-  googlePlaceUrl: "https://g.page/r/CYvzhQUHWixPEBM/review",
+  googlePlaceUrl: "https://g.page/r/Cb1zt1msXsX9EBM/review",
   verified: true,
   rating: 4.9,
   totalReviews: 2450,
